@@ -1,4 +1,5 @@
-//handle HTTP requests/responses
+// handle HTTP requests/responses
+const path = require("path");
 const express = require("express");
 const cors = require("cors");
 const Database = require("better-sqlite3");
@@ -63,6 +64,9 @@ app.delete("/api/notes/:id", (req, res) => {
     return res.status(404).json({ error: "Note not found" });
   res.status(204).end();
 });
+
+// serve the built Vue app
+app.use(express.static(path.join(__dirname, "../frontend/dist")));
 
 // 404 for any other route
 app.use((req, res) => {
