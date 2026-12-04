@@ -15,7 +15,7 @@ A simple note management app where you can create, view, edit, search and delete
 
 ## Tech Stack
 
-- **Frontend:** Vue 3
+- **Frontend:** Vue.js
 - **Styling:** Tailwind CSS v4
 - **Backend:** Node.js / Express 5 (REST API)
 - **Database:** SQLite
